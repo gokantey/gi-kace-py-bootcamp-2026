@@ -8,4 +8,3 @@ if rain == "yes":
         print("Take an umbrella.")
 else:
     print("Enjoy your day!")
-    
